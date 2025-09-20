@@ -1,0 +1,1501 @@
+customer_id,latent_persona
+1,VIP Loyal
+2,New/Infrequent
+3,New/Infrequent
+4,At Risk
+5,At Risk
+6,Weekend Warriors
+7,VIP Loyal
+8,New/Infrequent
+9,Bargain Hunter
+10,VIP Loyal
+11,At Risk
+12,Weekend Warriors
+13,New/Infrequent
+14,New/Infrequent
+15,New/Infrequent
+16,New/Infrequent
+17,At Risk
+18,VIP Loyal
+19,Weekend Warriors
+20,At Risk
+21,At Risk
+22,Bargain Hunter
+23,VIP Loyal
+24,Weekend Warriors
+25,New/Infrequent
+26,New/Infrequent
+27,At Risk
+28,Weekend Warriors
+29,At Risk
+30,At Risk
+31,At Risk
+32,Bargain Hunter
+33,VIP Loyal
+34,At Risk
+35,Weekend Warriors
+36,VIP Loyal
+37,Weekend Warriors
+38,Weekend Warriors
+39,Bargain Hunter
+40,New/Infrequent
+41,VIP Loyal
+42,New/Infrequent
+43,New/Infrequent
+44,Bargain Hunter
+45,VIP Loyal
+46,Weekend Warriors
+47,At Risk
+48,Weekend Warriors
+49,New/Infrequent
+50,New/Infrequent
+51,New/Infrequent
+52,VIP Loyal
+53,Bargain Hunter
+54,At Risk
+55,At Risk
+56,VIP Loyal
+57,At Risk
+58,VIP Loyal
+59,New/Infrequent
+60,New/Infrequent
+61,Weekend Warriors
+62,New/Infrequent
+63,Bargain Hunter
+64,Weekend Warriors
+65,At Risk
+66,Bargain Hunter
+67,Weekend Warriors
+68,Bargain Hunter
+69,VIP Loyal
+70,At Risk
+71,New/Infrequent
+72,VIP Loyal
+73,At Risk
+74,VIP Loyal
+75,New/Infrequent
+76,At Risk
+77,Bargain Hunter
+78,Bargain Hunter
+79,At Risk
+80,New/Infrequent
+81,Weekend Warriors
+82,At Risk
+83,VIP Loyal
+84,Weekend Warriors
+85,New/Infrequent
+86,New/Infrequent
+87,VIP Loyal
+88,Bargain Hunter
+89,New/Infrequent
+90,Weekend Warriors
+91,At Risk
+92,Weekend Warriors
+93,Weekend Warriors
+94,Bargain Hunter
+95,Weekend Warriors
+96,Bargain Hunter
+97,Bargain Hunter
+98,New/Infrequent
+99,New/Infrequent
+100,VIP Loyal
+101,Weekend Warriors
+102,VIP Loyal
+103,Weekend Warriors
+104,VIP Loyal
+105,New/Infrequent
+106,New/Infrequent
+107,New/Infrequent
+108,New/Infrequent
+109,At Risk
+110,New/Infrequent
+111,Bargain Hunter
+112,New/Infrequent
+113,At Risk
+114,At Risk
+115,At Risk
+116,At Risk
+117,VIP Loyal
+118,VIP Loyal
+119,Bargain Hunter
+120,VIP Loyal
+121,At Risk
+122,New/Infrequent
+123,New/Infrequent
+124,At Risk
+125,Weekend Warriors
+126,At Risk
+127,VIP Loyal
+128,New/Infrequent
+129,At Risk
+130,New/Infrequent
+131,At Risk
+132,At Risk
+133,VIP Loyal
+134,At Risk
+135,New/Infrequent
+136,Bargain Hunter
+137,New/Infrequent
+138,VIP Loyal
+139,Bargain Hunter
+140,At Risk
+141,Weekend Warriors
+142,Bargain Hunter
+143,Bargain Hunter
+144,At Risk
+145,Weekend Warriors
+146,Weekend Warriors
+147,VIP Loyal
+148,Bargain Hunter
+149,Weekend Warriors
+150,VIP Loyal
+151,Weekend Warriors
+152,Bargain Hunter
+153,Weekend Warriors
+154,Bargain Hunter
+155,At Risk
+156,New/Infrequent
+157,VIP Loyal
+158,At Risk
+159,At Risk
+160,New/Infrequent
+161,Weekend Warriors
+162,New/Infrequent
+163,At Risk
+164,At Risk
+165,At Risk
+166,Weekend Warriors
+167,Bargain Hunter
+168,VIP Loyal
+169,Bargain Hunter
+170,VIP Loyal
+171,VIP Loyal
+172,VIP Loyal
+173,New/Infrequent
+174,New/Infrequent
+175,New/Infrequent
+176,At Risk
+177,New/Infrequent
+178,VIP Loyal
+179,Weekend Warriors
+180,At Risk
+181,Weekend Warriors
+182,VIP Loyal
+183,At Risk
+184,New/Infrequent
+185,At Risk
+186,At Risk
+187,VIP Loyal
+188,Bargain Hunter
+189,Bargain Hunter
+190,Bargain Hunter
+191,New/Infrequent
+192,New/Infrequent
+193,New/Infrequent
+194,Bargain Hunter
+195,Weekend Warriors
+196,VIP Loyal
+197,Bargain Hunter
+198,VIP Loyal
+199,Bargain Hunter
+200,Weekend Warriors
+201,Bargain Hunter
+202,Weekend Warriors
+203,At Risk
+204,New/Infrequent
+205,At Risk
+206,Bargain Hunter
+207,New/Infrequent
+208,Weekend Warriors
+209,Bargain Hunter
+210,New/Infrequent
+211,Bargain Hunter
+212,New/Infrequent
+213,New/Infrequent
+214,At Risk
+215,New/Infrequent
+216,Bargain Hunter
+217,VIP Loyal
+218,VIP Loyal
+219,At Risk
+220,Weekend Warriors
+221,VIP Loyal
+222,At Risk
+223,New/Infrequent
+224,Bargain Hunter
+225,New/Infrequent
+226,Bargain Hunter
+227,Weekend Warriors
+228,At Risk
+229,At Risk
+230,VIP Loyal
+231,At Risk
+232,Weekend Warriors
+233,VIP Loyal
+234,New/Infrequent
+235,At Risk
+236,New/Infrequent
+237,New/Infrequent
+238,At Risk
+239,Bargain Hunter
+240,New/Infrequent
+241,VIP Loyal
+242,At Risk
+243,VIP Loyal
+244,New/Infrequent
+245,New/Infrequent
+246,VIP Loyal
+247,New/Infrequent
+248,At Risk
+249,New/Infrequent
+250,VIP Loyal
+251,VIP Loyal
+252,At Risk
+253,VIP Loyal
+254,Bargain Hunter
+255,New/Infrequent
+256,VIP Loyal
+257,New/Infrequent
+258,VIP Loyal
+259,VIP Loyal
+260,At Risk
+261,New/Infrequent
+262,VIP Loyal
+263,Bargain Hunter
+264,Weekend Warriors
+265,Weekend Warriors
+266,At Risk
+267,At Risk
+268,Bargain Hunter
+269,New/Infrequent
+270,At Risk
+271,Bargain Hunter
+272,VIP Loyal
+273,VIP Loyal
+274,Weekend Warriors
+275,At Risk
+276,At Risk
+277,At Risk
+278,New/Infrequent
+279,VIP Loyal
+280,VIP Loyal
+281,Bargain Hunter
+282,At Risk
+283,New/Infrequent
+284,At Risk
+285,At Risk
+286,Weekend Warriors
+287,VIP Loyal
+288,At Risk
+289,At Risk
+290,At Risk
+291,Weekend Warriors
+292,Bargain Hunter
+293,Weekend Warriors
+294,Bargain Hunter
+295,At Risk
+296,At Risk
+297,Weekend Warriors
+298,At Risk
+299,Bargain Hunter
+300,VIP Loyal
+301,Bargain Hunter
+302,Weekend Warriors
+303,VIP Loyal
+304,Weekend Warriors
+305,At Risk
+306,VIP Loyal
+307,Bargain Hunter
+308,At Risk
+309,Bargain Hunter
+310,VIP Loyal
+311,New/Infrequent
+312,New/Infrequent
+313,VIP Loyal
+314,Bargain Hunter
+315,Bargain Hunter
+316,New/Infrequent
+317,New/Infrequent
+318,New/Infrequent
+319,Weekend Warriors
+320,New/Infrequent
+321,Bargain Hunter
+322,VIP Loyal
+323,New/Infrequent
+324,Weekend Warriors
+325,Weekend Warriors
+326,Bargain Hunter
+327,Bargain Hunter
+328,VIP Loyal
+329,VIP Loyal
+330,At Risk
+331,At Risk
+332,Bargain Hunter
+333,Bargain Hunter
+334,Weekend Warriors
+335,At Risk
+336,Weekend Warriors
+337,Weekend Warriors
+338,Bargain Hunter
+339,Bargain Hunter
+340,Weekend Warriors
+341,New/Infrequent
+342,Bargain Hunter
+343,New/Infrequent
+344,At Risk
+345,Weekend Warriors
+346,Bargain Hunter
+347,Weekend Warriors
+348,Weekend Warriors
+349,VIP Loyal
+350,VIP Loyal
+351,At Risk
+352,VIP Loyal
+353,Bargain Hunter
+354,At Risk
+355,Weekend Warriors
+356,Weekend Warriors
+357,VIP Loyal
+358,Weekend Warriors
+359,VIP Loyal
+360,New/Infrequent
+361,Weekend Warriors
+362,Weekend Warriors
+363,Bargain Hunter
+364,Weekend Warriors
+365,VIP Loyal
+366,At Risk
+367,At Risk
+368,Bargain Hunter
+369,VIP Loyal
+370,New/Infrequent
+371,Bargain Hunter
+372,New/Infrequent
+373,At Risk
+374,Bargain Hunter
+375,Weekend Warriors
+376,VIP Loyal
+377,New/Infrequent
+378,New/Infrequent
+379,Bargain Hunter
+380,Bargain Hunter
+381,VIP Loyal
+382,Weekend Warriors
+383,Weekend Warriors
+384,Bargain Hunter
+385,VIP Loyal
+386,VIP Loyal
+387,VIP Loyal
+388,Weekend Warriors
+389,Weekend Warriors
+390,VIP Loyal
+391,New/Infrequent
+392,VIP Loyal
+393,Bargain Hunter
+394,At Risk
+395,New/Infrequent
+396,Weekend Warriors
+397,VIP Loyal
+398,VIP Loyal
+399,Bargain Hunter
+400,Bargain Hunter
+401,Weekend Warriors
+402,New/Infrequent
+403,Bargain Hunter
+404,Weekend Warriors
+405,At Risk
+406,At Risk
+407,At Risk
+408,VIP Loyal
+409,Weekend Warriors
+410,VIP Loyal
+411,VIP Loyal
+412,Bargain Hunter
+413,Bargain Hunter
+414,VIP Loyal
+415,VIP Loyal
+416,New/Infrequent
+417,Weekend Warriors
+418,VIP Loyal
+419,Bargain Hunter
+420,At Risk
+421,Weekend Warriors
+422,New/Infrequent
+423,New/Infrequent
+424,At Risk
+425,At Risk
+426,VIP Loyal
+427,Weekend Warriors
+428,Weekend Warriors
+429,VIP Loyal
+430,New/Infrequent
+431,VIP Loyal
+432,New/Infrequent
+433,Weekend Warriors
+434,VIP Loyal
+435,At Risk
+436,VIP Loyal
+437,At Risk
+438,Weekend Warriors
+439,VIP Loyal
+440,Bargain Hunter
+441,Weekend Warriors
+442,Bargain Hunter
+443,VIP Loyal
+444,At Risk
+445,At Risk
+446,New/Infrequent
+447,Bargain Hunter
+448,Weekend Warriors
+449,At Risk
+450,Bargain Hunter
+451,Weekend Warriors
+452,Weekend Warriors
+453,At Risk
+454,VIP Loyal
+455,At Risk
+456,At Risk
+457,VIP Loyal
+458,New/Infrequent
+459,Weekend Warriors
+460,VIP Loyal
+461,New/Infrequent
+462,VIP Loyal
+463,New/Infrequent
+464,At Risk
+465,VIP Loyal
+466,Weekend Warriors
+467,VIP Loyal
+468,At Risk
+469,VIP Loyal
+470,Weekend Warriors
+471,New/Infrequent
+472,Weekend Warriors
+473,At Risk
+474,At Risk
+475,New/Infrequent
+476,New/Infrequent
+477,Weekend Warriors
+478,VIP Loyal
+479,New/Infrequent
+480,VIP Loyal
+481,Bargain Hunter
+482,Weekend Warriors
+483,Bargain Hunter
+484,New/Infrequent
+485,At Risk
+486,Bargain Hunter
+487,Bargain Hunter
+488,At Risk
+489,New/Infrequent
+490,New/Infrequent
+491,Weekend Warriors
+492,Weekend Warriors
+493,New/Infrequent
+494,New/Infrequent
+495,Bargain Hunter
+496,At Risk
+497,VIP Loyal
+498,Bargain Hunter
+499,Weekend Warriors
+500,At Risk
+501,VIP Loyal
+502,New/Infrequent
+503,Weekend Warriors
+504,Weekend Warriors
+505,Bargain Hunter
+506,At Risk
+507,At Risk
+508,Bargain Hunter
+509,Bargain Hunter
+510,Bargain Hunter
+511,Weekend Warriors
+512,New/Infrequent
+513,Weekend Warriors
+514,Weekend Warriors
+515,Weekend Warriors
+516,VIP Loyal
+517,Weekend Warriors
+518,VIP Loyal
+519,At Risk
+520,At Risk
+521,Bargain Hunter
+522,VIP Loyal
+523,VIP Loyal
+524,Weekend Warriors
+525,Bargain Hunter
+526,Bargain Hunter
+527,Weekend Warriors
+528,VIP Loyal
+529,Weekend Warriors
+530,Weekend Warriors
+531,At Risk
+532,VIP Loyal
+533,VIP Loyal
+534,Bargain Hunter
+535,At Risk
+536,VIP Loyal
+537,At Risk
+538,VIP Loyal
+539,At Risk
+540,VIP Loyal
+541,New/Infrequent
+542,VIP Loyal
+543,VIP Loyal
+544,VIP Loyal
+545,Weekend Warriors
+546,VIP Loyal
+547,At Risk
+548,At Risk
+549,At Risk
+550,New/Infrequent
+551,Weekend Warriors
+552,Bargain Hunter
+553,Weekend Warriors
+554,Bargain Hunter
+555,Weekend Warriors
+556,At Risk
+557,New/Infrequent
+558,Weekend Warriors
+559,New/Infrequent
+560,Weekend Warriors
+561,At Risk
+562,VIP Loyal
+563,At Risk
+564,VIP Loyal
+565,Weekend Warriors
+566,Bargain Hunter
+567,Bargain Hunter
+568,Bargain Hunter
+569,New/Infrequent
+570,At Risk
+571,Weekend Warriors
+572,At Risk
+573,Bargain Hunter
+574,VIP Loyal
+575,VIP Loyal
+576,Bargain Hunter
+577,Weekend Warriors
+578,At Risk
+579,Weekend Warriors
+580,VIP Loyal
+581,VIP Loyal
+582,Weekend Warriors
+583,VIP Loyal
+584,VIP Loyal
+585,At Risk
+586,Weekend Warriors
+587,New/Infrequent
+588,VIP Loyal
+589,Weekend Warriors
+590,Weekend Warriors
+591,Weekend Warriors
+592,Weekend Warriors
+593,Bargain Hunter
+594,Weekend Warriors
+595,Bargain Hunter
+596,Weekend Warriors
+597,At Risk
+598,New/Infrequent
+599,New/Infrequent
+600,New/Infrequent
+601,New/Infrequent
+602,New/Infrequent
+603,New/Infrequent
+604,VIP Loyal
+605,Weekend Warriors
+606,At Risk
+607,Bargain Hunter
+608,At Risk
+609,Weekend Warriors
+610,Weekend Warriors
+611,Weekend Warriors
+612,At Risk
+613,New/Infrequent
+614,Bargain Hunter
+615,New/Infrequent
+616,New/Infrequent
+617,Bargain Hunter
+618,Bargain Hunter
+619,VIP Loyal
+620,VIP Loyal
+621,At Risk
+622,At Risk
+623,VIP Loyal
+624,At Risk
+625,New/Infrequent
+626,Bargain Hunter
+627,Bargain Hunter
+628,Bargain Hunter
+629,At Risk
+630,Bargain Hunter
+631,New/Infrequent
+632,Bargain Hunter
+633,At Risk
+634,Bargain Hunter
+635,VIP Loyal
+636,New/Infrequent
+637,Bargain Hunter
+638,Bargain Hunter
+639,New/Infrequent
+640,Weekend Warriors
+641,New/Infrequent
+642,Weekend Warriors
+643,Weekend Warriors
+644,At Risk
+645,New/Infrequent
+646,Bargain Hunter
+647,At Risk
+648,At Risk
+649,Weekend Warriors
+650,Weekend Warriors
+651,At Risk
+652,New/Infrequent
+653,Bargain Hunter
+654,Weekend Warriors
+655,At Risk
+656,At Risk
+657,New/Infrequent
+658,New/Infrequent
+659,VIP Loyal
+660,Bargain Hunter
+661,VIP Loyal
+662,New/Infrequent
+663,VIP Loyal
+664,Bargain Hunter
+665,At Risk
+666,New/Infrequent
+667,At Risk
+668,Weekend Warriors
+669,Weekend Warriors
+670,VIP Loyal
+671,Weekend Warriors
+672,New/Infrequent
+673,New/Infrequent
+674,VIP Loyal
+675,New/Infrequent
+676,New/Infrequent
+677,At Risk
+678,VIP Loyal
+679,At Risk
+680,Weekend Warriors
+681,New/Infrequent
+682,VIP Loyal
+683,Weekend Warriors
+684,Weekend Warriors
+685,VIP Loyal
+686,Weekend Warriors
+687,At Risk
+688,At Risk
+689,At Risk
+690,New/Infrequent
+691,Weekend Warriors
+692,New/Infrequent
+693,Weekend Warriors
+694,Weekend Warriors
+695,VIP Loyal
+696,Bargain Hunter
+697,New/Infrequent
+698,At Risk
+699,VIP Loyal
+700,VIP Loyal
+701,At Risk
+702,New/Infrequent
+703,VIP Loyal
+704,VIP Loyal
+705,VIP Loyal
+706,At Risk
+707,VIP Loyal
+708,At Risk
+709,At Risk
+710,At Risk
+711,New/Infrequent
+712,At Risk
+713,New/Infrequent
+714,New/Infrequent
+715,Weekend Warriors
+716,New/Infrequent
+717,At Risk
+718,At Risk
+719,Bargain Hunter
+720,At Risk
+721,VIP Loyal
+722,Weekend Warriors
+723,Weekend Warriors
+724,VIP Loyal
+725,New/Infrequent
+726,VIP Loyal
+727,New/Infrequent
+728,VIP Loyal
+729,At Risk
+730,New/Infrequent
+731,New/Infrequent
+732,At Risk
+733,Weekend Warriors
+734,New/Infrequent
+735,Bargain Hunter
+736,New/Infrequent
+737,New/Infrequent
+738,Bargain Hunter
+739,New/Infrequent
+740,Weekend Warriors
+741,Weekend Warriors
+742,New/Infrequent
+743,New/Infrequent
+744,Bargain Hunter
+745,New/Infrequent
+746,Bargain Hunter
+747,At Risk
+748,Bargain Hunter
+749,Bargain Hunter
+750,VIP Loyal
+751,Weekend Warriors
+752,VIP Loyal
+753,VIP Loyal
+754,Weekend Warriors
+755,At Risk
+756,At Risk
+757,New/Infrequent
+758,Bargain Hunter
+759,VIP Loyal
+760,New/Infrequent
+761,VIP Loyal
+762,At Risk
+763,Weekend Warriors
+764,Weekend Warriors
+765,Bargain Hunter
+766,New/Infrequent
+767,New/Infrequent
+768,At Risk
+769,VIP Loyal
+770,Bargain Hunter
+771,New/Infrequent
+772,Weekend Warriors
+773,VIP Loyal
+774,New/Infrequent
+775,Weekend Warriors
+776,Weekend Warriors
+777,At Risk
+778,VIP Loyal
+779,Bargain Hunter
+780,Weekend Warriors
+781,Weekend Warriors
+782,New/Infrequent
+783,VIP Loyal
+784,VIP Loyal
+785,At Risk
+786,At Risk
+787,VIP Loyal
+788,New/Infrequent
+789,At Risk
+790,VIP Loyal
+791,VIP Loyal
+792,At Risk
+793,New/Infrequent
+794,Weekend Warriors
+795,At Risk
+796,Bargain Hunter
+797,Weekend Warriors
+798,At Risk
+799,Bargain Hunter
+800,At Risk
+801,VIP Loyal
+802,Bargain Hunter
+803,At Risk
+804,Weekend Warriors
+805,New/Infrequent
+806,New/Infrequent
+807,At Risk
+808,VIP Loyal
+809,Bargain Hunter
+810,Weekend Warriors
+811,VIP Loyal
+812,Weekend Warriors
+813,New/Infrequent
+814,Bargain Hunter
+815,New/Infrequent
+816,Weekend Warriors
+817,VIP Loyal
+818,VIP Loyal
+819,New/Infrequent
+820,Weekend Warriors
+821,VIP Loyal
+822,New/Infrequent
+823,VIP Loyal
+824,New/Infrequent
+825,New/Infrequent
+826,VIP Loyal
+827,New/Infrequent
+828,Weekend Warriors
+829,Weekend Warriors
+830,VIP Loyal
+831,Bargain Hunter
+832,Bargain Hunter
+833,At Risk
+834,VIP Loyal
+835,Weekend Warriors
+836,New/Infrequent
+837,Weekend Warriors
+838,VIP Loyal
+839,VIP Loyal
+840,Weekend Warriors
+841,Bargain Hunter
+842,New/Infrequent
+843,Weekend Warriors
+844,VIP Loyal
+845,VIP Loyal
+846,VIP Loyal
+847,VIP Loyal
+848,VIP Loyal
+849,Weekend Warriors
+850,New/Infrequent
+851,Weekend Warriors
+852,Weekend Warriors
+853,Weekend Warriors
+854,Bargain Hunter
+855,Bargain Hunter
+856,Weekend Warriors
+857,Bargain Hunter
+858,VIP Loyal
+859,New/Infrequent
+860,Weekend Warriors
+861,Weekend Warriors
+862,Weekend Warriors
+863,VIP Loyal
+864,New/Infrequent
+865,Weekend Warriors
+866,New/Infrequent
+867,Weekend Warriors
+868,Weekend Warriors
+869,At Risk
+870,VIP Loyal
+871,At Risk
+872,Bargain Hunter
+873,VIP Loyal
+874,VIP Loyal
+875,New/Infrequent
+876,At Risk
+877,At Risk
+878,New/Infrequent
+879,At Risk
+880,New/Infrequent
+881,VIP Loyal
+882,Weekend Warriors
+883,At Risk
+884,VIP Loyal
+885,Weekend Warriors
+886,New/Infrequent
+887,VIP Loyal
+888,VIP Loyal
+889,VIP Loyal
+890,Bargain Hunter
+891,VIP Loyal
+892,New/Infrequent
+893,At Risk
+894,Weekend Warriors
+895,New/Infrequent
+896,New/Infrequent
+897,At Risk
+898,VIP Loyal
+899,VIP Loyal
+900,New/Infrequent
+901,VIP Loyal
+902,VIP Loyal
+903,Bargain Hunter
+904,Weekend Warriors
+905,At Risk
+906,New/Infrequent
+907,At Risk
+908,VIP Loyal
+909,Bargain Hunter
+910,VIP Loyal
+911,New/Infrequent
+912,VIP Loyal
+913,Bargain Hunter
+914,Weekend Warriors
+915,At Risk
+916,At Risk
+917,At Risk
+918,New/Infrequent
+919,Bargain Hunter
+920,New/Infrequent
+921,Weekend Warriors
+922,At Risk
+923,At Risk
+924,VIP Loyal
+925,Bargain Hunter
+926,Weekend Warriors
+927,At Risk
+928,Bargain Hunter
+929,At Risk
+930,At Risk
+931,At Risk
+932,New/Infrequent
+933,Bargain Hunter
+934,New/Infrequent
+935,At Risk
+936,Weekend Warriors
+937,VIP Loyal
+938,VIP Loyal
+939,At Risk
+940,At Risk
+941,New/Infrequent
+942,At Risk
+943,Weekend Warriors
+944,At Risk
+945,VIP Loyal
+946,VIP Loyal
+947,Weekend Warriors
+948,VIP Loyal
+949,Weekend Warriors
+950,Bargain Hunter
+951,VIP Loyal
+952,Bargain Hunter
+953,New/Infrequent
+954,At Risk
+955,New/Infrequent
+956,New/Infrequent
+957,At Risk
+958,New/Infrequent
+959,Weekend Warriors
+960,At Risk
+961,VIP Loyal
+962,At Risk
+963,Weekend Warriors
+964,Bargain Hunter
+965,Weekend Warriors
+966,At Risk
+967,New/Infrequent
+968,Bargain Hunter
+969,Weekend Warriors
+970,VIP Loyal
+971,Bargain Hunter
+972,At Risk
+973,At Risk
+974,At Risk
+975,VIP Loyal
+976,Bargain Hunter
+977,VIP Loyal
+978,At Risk
+979,Bargain Hunter
+980,At Risk
+981,At Risk
+982,New/Infrequent
+983,At Risk
+984,New/Infrequent
+985,At Risk
+986,New/Infrequent
+987,New/Infrequent
+988,Bargain Hunter
+989,Bargain Hunter
+990,New/Infrequent
+991,Bargain Hunter
+992,At Risk
+993,VIP Loyal
+994,At Risk
+995,At Risk
+996,New/Infrequent
+997,At Risk
+998,Bargain Hunter
+999,Weekend Warriors
+1000,At Risk
+1001,Weekend Warriors
+1002,New/Infrequent
+1003,At Risk
+1004,Weekend Warriors
+1005,VIP Loyal
+1006,Weekend Warriors
+1007,Weekend Warriors
+1008,At Risk
+1009,New/Infrequent
+1010,At Risk
+1011,Bargain Hunter
+1012,New/Infrequent
+1013,Bargain Hunter
+1014,Bargain Hunter
+1015,At Risk
+1016,Weekend Warriors
+1017,Bargain Hunter
+1018,At Risk
+1019,VIP Loyal
+1020,VIP Loyal
+1021,VIP Loyal
+1022,VIP Loyal
+1023,Weekend Warriors
+1024,Weekend Warriors
+1025,Weekend Warriors
+1026,VIP Loyal
+1027,VIP Loyal
+1028,Bargain Hunter
+1029,At Risk
+1030,Bargain Hunter
+1031,At Risk
+1032,VIP Loyal
+1033,New/Infrequent
+1034,Bargain Hunter
+1035,VIP Loyal
+1036,New/Infrequent
+1037,Weekend Warriors
+1038,VIP Loyal
+1039,At Risk
+1040,Weekend Warriors
+1041,New/Infrequent
+1042,Weekend Warriors
+1043,At Risk
+1044,Bargain Hunter
+1045,New/Infrequent
+1046,VIP Loyal
+1047,Bargain Hunter
+1048,New/Infrequent
+1049,New/Infrequent
+1050,VIP Loyal
+1051,At Risk
+1052,Bargain Hunter
+1053,At Risk
+1054,Weekend Warriors
+1055,VIP Loyal
+1056,Weekend Warriors
+1057,At Risk
+1058,New/Infrequent
+1059,At Risk
+1060,Bargain Hunter
+1061,New/Infrequent
+1062,New/Infrequent
+1063,VIP Loyal
+1064,New/Infrequent
+1065,New/Infrequent
+1066,Bargain Hunter
+1067,Weekend Warriors
+1068,New/Infrequent
+1069,Bargain Hunter
+1070,VIP Loyal
+1071,New/Infrequent
+1072,Bargain Hunter
+1073,New/Infrequent
+1074,At Risk
+1075,At Risk
+1076,VIP Loyal
+1077,New/Infrequent
+1078,VIP Loyal
+1079,At Risk
+1080,Weekend Warriors
+1081,Weekend Warriors
+1082,Weekend Warriors
+1083,Weekend Warriors
+1084,At Risk
+1085,Bargain Hunter
+1086,Weekend Warriors
+1087,Weekend Warriors
+1088,Weekend Warriors
+1089,New/Infrequent
+1090,VIP Loyal
+1091,At Risk
+1092,At Risk
+1093,Weekend Warriors
+1094,Bargain Hunter
+1095,Bargain Hunter
+1096,VIP Loyal
+1097,Weekend Warriors
+1098,New/Infrequent
+1099,VIP Loyal
+1100,At Risk
+1101,At Risk
+1102,At Risk
+1103,Weekend Warriors
+1104,VIP Loyal
+1105,Bargain Hunter
+1106,VIP Loyal
+1107,Bargain Hunter
+1108,Weekend Warriors
+1109,Weekend Warriors
+1110,VIP Loyal
+1111,New/Infrequent
+1112,Bargain Hunter
+1113,VIP Loyal
+1114,Bargain Hunter
+1115,VIP Loyal
+1116,At Risk
+1117,Weekend Warriors
+1118,At Risk
+1119,New/Infrequent
+1120,At Risk
+1121,VIP Loyal
+1122,VIP Loyal
+1123,Bargain Hunter
+1124,Bargain Hunter
+1125,Weekend Warriors
+1126,Weekend Warriors
+1127,Weekend Warriors
+1128,New/Infrequent
+1129,At Risk
+1130,New/Infrequent
+1131,At Risk
+1132,New/Infrequent
+1133,New/Infrequent
+1134,New/Infrequent
+1135,New/Infrequent
+1136,VIP Loyal
+1137,New/Infrequent
+1138,Bargain Hunter
+1139,New/Infrequent
+1140,At Risk
+1141,Weekend Warriors
+1142,Bargain Hunter
+1143,Weekend Warriors
+1144,Weekend Warriors
+1145,Bargain Hunter
+1146,At Risk
+1147,At Risk
+1148,New/Infrequent
+1149,New/Infrequent
+1150,Weekend Warriors
+1151,Bargain Hunter
+1152,At Risk
+1153,At Risk
+1154,Weekend Warriors
+1155,Bargain Hunter
+1156,At Risk
+1157,VIP Loyal
+1158,Weekend Warriors
+1159,Bargain Hunter
+1160,Bargain Hunter
+1161,At Risk
+1162,At Risk
+1163,Weekend Warriors
+1164,At Risk
+1165,At Risk
+1166,VIP Loyal
+1167,VIP Loyal
+1168,Bargain Hunter
+1169,Weekend Warriors
+1170,Weekend Warriors
+1171,New/Infrequent
+1172,New/Infrequent
+1173,Bargain Hunter
+1174,VIP Loyal
+1175,VIP Loyal
+1176,Bargain Hunter
+1177,Bargain Hunter
+1178,VIP Loyal
+1179,Bargain Hunter
+1180,VIP Loyal
+1181,New/Infrequent
+1182,Weekend Warriors
+1183,New/Infrequent
+1184,At Risk
+1185,At Risk
+1186,Bargain Hunter
+1187,VIP Loyal
+1188,At Risk
+1189,At Risk
+1190,VIP Loyal
+1191,At Risk
+1192,Bargain Hunter
+1193,VIP Loyal
+1194,New/Infrequent
+1195,At Risk
+1196,New/Infrequent
+1197,New/Infrequent
+1198,Weekend Warriors
+1199,Weekend Warriors
+1200,New/Infrequent
+1201,Weekend Warriors
+1202,At Risk
+1203,Weekend Warriors
+1204,New/Infrequent
+1205,New/Infrequent
+1206,Weekend Warriors
+1207,At Risk
+1208,New/Infrequent
+1209,Bargain Hunter
+1210,Weekend Warriors
+1211,New/Infrequent
+1212,New/Infrequent
+1213,At Risk
+1214,Weekend Warriors
+1215,VIP Loyal
+1216,VIP Loyal
+1217,At Risk
+1218,New/Infrequent
+1219,Weekend Warriors
+1220,At Risk
+1221,New/Infrequent
+1222,At Risk
+1223,Weekend Warriors
+1224,New/Infrequent
+1225,At Risk
+1226,Weekend Warriors
+1227,VIP Loyal
+1228,Weekend Warriors
+1229,VIP Loyal
+1230,Bargain Hunter
+1231,Weekend Warriors
+1232,New/Infrequent
+1233,Weekend Warriors
+1234,New/Infrequent
+1235,New/Infrequent
+1236,Bargain Hunter
+1237,VIP Loyal
+1238,VIP Loyal
+1239,Bargain Hunter
+1240,VIP Loyal
+1241,At Risk
+1242,New/Infrequent
+1243,Weekend Warriors
+1244,At Risk
+1245,Weekend Warriors
+1246,Weekend Warriors
+1247,Weekend Warriors
+1248,At Risk
+1249,Bargain Hunter
+1250,Weekend Warriors
+1251,Bargain Hunter
+1252,At Risk
+1253,VIP Loyal
+1254,New/Infrequent
+1255,New/Infrequent
+1256,VIP Loyal
+1257,Bargain Hunter
+1258,At Risk
+1259,At Risk
+1260,Weekend Warriors
+1261,Bargain Hunter
+1262,Weekend Warriors
+1263,At Risk
+1264,Weekend Warriors
+1265,Bargain Hunter
+1266,VIP Loyal
+1267,VIP Loyal
+1268,Bargain Hunter
+1269,Weekend Warriors
+1270,VIP Loyal
+1271,Bargain Hunter
+1272,VIP Loyal
+1273,Weekend Warriors
+1274,New/Infrequent
+1275,New/Infrequent
+1276,New/Infrequent
+1277,New/Infrequent
+1278,New/Infrequent
+1279,VIP Loyal
+1280,Weekend Warriors
+1281,New/Infrequent
+1282,New/Infrequent
+1283,Bargain Hunter
+1284,Weekend Warriors
+1285,Bargain Hunter
+1286,VIP Loyal
+1287,Weekend Warriors
+1288,Bargain Hunter
+1289,VIP Loyal
+1290,New/Infrequent
+1291,Bargain Hunter
+1292,Weekend Warriors
+1293,At Risk
+1294,VIP Loyal
+1295,Weekend Warriors
+1296,At Risk
+1297,Bargain Hunter
+1298,New/Infrequent
+1299,At Risk
+1300,VIP Loyal
+1301,New/Infrequent
+1302,At Risk
+1303,New/Infrequent
+1304,Weekend Warriors
+1305,New/Infrequent
+1306,New/Infrequent
+1307,Bargain Hunter
+1308,Bargain Hunter
+1309,At Risk
+1310,Weekend Warriors
+1311,At Risk
+1312,Bargain Hunter
+1313,New/Infrequent
+1314,Weekend Warriors
+1315,Weekend Warriors
+1316,Bargain Hunter
+1317,New/Infrequent
+1318,At Risk
+1319,At Risk
+1320,Bargain Hunter
+1321,VIP Loyal
+1322,Bargain Hunter
+1323,At Risk
+1324,Weekend Warriors
+1325,Weekend Warriors
+1326,VIP Loyal
+1327,New/Infrequent
+1328,VIP Loyal
+1329,New/Infrequent
+1330,Bargain Hunter
+1331,At Risk
+1332,New/Infrequent
+1333,At Risk
+1334,Weekend Warriors
+1335,At Risk
+1336,Weekend Warriors
+1337,New/Infrequent
+1338,Bargain Hunter
+1339,New/Infrequent
+1340,At Risk
+1341,At Risk
+1342,VIP Loyal
+1343,VIP Loyal
+1344,At Risk
+1345,VIP Loyal
+1346,Weekend Warriors
+1347,Weekend Warriors
+1348,New/Infrequent
+1349,New/Infrequent
+1350,At Risk
+1351,VIP Loyal
+1352,Bargain Hunter
+1353,At Risk
+1354,Weekend Warriors
+1355,Bargain Hunter
+1356,At Risk
+1357,Bargain Hunter
+1358,VIP Loyal
+1359,VIP Loyal
+1360,Bargain Hunter
+1361,VIP Loyal
+1362,VIP Loyal
+1363,Bargain Hunter
+1364,Bargain Hunter
+1365,At Risk
+1366,VIP Loyal
+1367,Bargain Hunter
+1368,At Risk
+1369,Weekend Warriors
+1370,New/Infrequent
+1371,Weekend Warriors
+1372,Bargain Hunter
+1373,At Risk
+1374,At Risk
+1375,Weekend Warriors
+1376,Weekend Warriors
+1377,Weekend Warriors
+1378,New/Infrequent
+1379,At Risk
+1380,At Risk
+1381,Weekend Warriors
+1382,Bargain Hunter
+1383,Bargain Hunter
+1384,Weekend Warriors
+1385,Bargain Hunter
+1386,Bargain Hunter
+1387,At Risk
+1388,Bargain Hunter
+1389,Weekend Warriors
+1390,Weekend Warriors
+1391,Bargain Hunter
+1392,At Risk
+1393,Weekend Warriors
+1394,New/Infrequent
+1395,Bargain Hunter
+1396,At Risk
+1397,New/Infrequent
+1398,New/Infrequent
+1399,VIP Loyal
+1400,Bargain Hunter
+1401,Weekend Warriors
+1402,Bargain Hunter
+1403,Bargain Hunter
+1404,Bargain Hunter
+1405,VIP Loyal
+1406,VIP Loyal
+1407,Bargain Hunter
+1408,Weekend Warriors
+1409,VIP Loyal
+1410,Bargain Hunter
+1411,VIP Loyal
+1412,At Risk
+1413,Bargain Hunter
+1414,New/Infrequent
+1415,At Risk
+1416,New/Infrequent
+1417,New/Infrequent
+1418,At Risk
+1419,Weekend Warriors
+1420,At Risk
+1421,Weekend Warriors
+1422,Weekend Warriors
+1423,At Risk
+1424,New/Infrequent
+1425,Bargain Hunter
+1426,Weekend Warriors
+1427,New/Infrequent
+1428,Weekend Warriors
+1429,Bargain Hunter
+1430,New/Infrequent
+1431,At Risk
+1432,VIP Loyal
+1433,VIP Loyal
+1434,At Risk
+1435,Bargain Hunter
+1436,VIP Loyal
+1437,At Risk
+1438,New/Infrequent
+1439,Bargain Hunter
+1440,Weekend Warriors
+1441,New/Infrequent
+1442,At Risk
+1443,Weekend Warriors
+1444,At Risk
+1445,VIP Loyal
+1446,VIP Loyal
+1447,Weekend Warriors
+1448,Weekend Warriors
+1449,New/Infrequent
+1450,VIP Loyal
+1451,Bargain Hunter
+1452,VIP Loyal
+1453,VIP Loyal
+1454,Bargain Hunter
+1455,At Risk
+1456,VIP Loyal
+1457,Weekend Warriors
+1458,At Risk
+1459,Bargain Hunter
+1460,At Risk
+1461,New/Infrequent
+1462,Bargain Hunter
+1463,VIP Loyal
+1464,VIP Loyal
+1465,Weekend Warriors
+1466,VIP Loyal
+1467,New/Infrequent
+1468,Bargain Hunter
+1469,New/Infrequent
+1470,VIP Loyal
+1471,Weekend Warriors
+1472,New/Infrequent
+1473,At Risk
+1474,Bargain Hunter
+1475,Weekend Warriors
+1476,Bargain Hunter
+1477,At Risk
+1478,Bargain Hunter
+1479,Bargain Hunter
+1480,At Risk
+1481,VIP Loyal
+1482,VIP Loyal
+1483,Bargain Hunter
+1484,VIP Loyal
+1485,At Risk
+1486,Weekend Warriors
+1487,VIP Loyal
+1488,VIP Loyal
+1489,VIP Loyal
+1490,At Risk
+1491,Bargain Hunter
+1492,At Risk
+1493,VIP Loyal
+1494,Bargain Hunter
+1495,At Risk
+1496,At Risk
+1497,At Risk
+1498,New/Infrequent
+1499,At Risk
+1500,Weekend Warriors
